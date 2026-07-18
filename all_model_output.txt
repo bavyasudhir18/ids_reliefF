@@ -1,0 +1,64 @@
+======
+KNN
+======
+
+    Metric  Baseline     Tuned
+0   Accuracy  0.519818  0.549879
+1  Precision  0.543952  0.581522
+2     Recall  0.519818  0.549879
+3   F1-Score  0.514367  0.552138
+
+========== Baseline SMOTE vs Tuned SMOTE KNN ==========
+
+      Metric  Baseline SMOTE  Tuned SMOTE
+0   Accuracy        0.519818     0.550817
+1  Precision        0.543952     0.582015
+2     Recall        0.519818     0.550817
+3   F1-Score        0.514367     0.554472
+
+===========================================================================
+Comparison of Baseline vs Tuned Logistic Regression
+===========================================================================
+   Metric  Baseline Logistic Regression  Tuned Logistic Regression
+ Accuracy                        0.4137                     0.4112
+Precision                        0.6904                     0.6762
+   Recall                        0.4137                     0.4112
+ F1-Score                        0.4834                     0.4768
+
+===============================================================================================
+Comparison of Baseline, Baseline + SMOTE and Tuned Gaussian Naive Bayes
+===============================================================================================
+   Metric  Baseline Naive Bayes  Baseline + SMOTE  Tuned Naive Bayes
+ Accuracy                0.2251            0.2136             0.3228
+Precision                0.6284            0.6251             0.6610
+   Recall                0.2251            0.2136             0.3228
+ F1-Score                0.2503            0.2365             0.3804
+
+==================
+Decision Tree
+==================
+
+                    Model  Accuracy  Precision  Recall  F1-Score
+0  Baseline Decision Tree    0.6231     0.6490  0.6231    0.6041
+1     Tuned Decision Tree    0.6239     0.5995  0.6239    0.5888
+
+===================
+Random Forest
+===================
+
+                    Model  Accuracy  Precision  Recall  F1-Score
+0  Baseline Random Forest    0.5936     0.6093  0.5936    0.5538
+1     Tuned Random Forest    0.5901     0.6071  0.5901    0.5416
+
+==========
+SVM
+==========
+
+           Baseline   Tuned
+Metric                     
+Accuracy     0.4246  0.5448
+Precision    0.6740  0.5754
+Recall       0.4246  0.5448
+F1-Score     0.4894  0.5297
+
+
