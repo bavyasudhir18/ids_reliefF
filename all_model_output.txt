@@ -1,6 +1,7 @@
-======
+========================================================================
 KNN
-======
+{'metric': 'manhattan', 'n_neighbors': 3, 'p': 1, 'weights': 'distance'}
+========================================================================
 
     Metric  Baseline     Tuned
 0   Accuracy  0.519818  0.549879
@@ -8,15 +9,10 @@ KNN
 2     Recall  0.519818  0.549879
 3   F1-Score  0.514367  0.552138
 
+===========================================================================
 ========== Baseline SMOTE vs Tuned SMOTE KNN ==========
-
-      Metric  Baseline SMOTE  Tuned SMOTE
-0   Accuracy        0.519818     0.550817
-1  Precision        0.543952     0.582015
-2     Recall        0.519818     0.550817
-3   F1-Score        0.514367     0.554472
-
-========== Baseline SMOTE vs Tuned SMOTE KNN ==========
+{'metric': 'manhattan', 'n_neighbors': 3, 'p': 1, 'weights': 'distance'}
+===========================================================================
 
       Metric  Baseline SMOTE  Tuned SMOTE
 0   Accuracy        0.519818     0.550817
@@ -26,6 +22,7 @@ KNN
 
 ===========================================================================
 Comparison of Baseline vs Tuned Logistic Regression
+{'C': 100, 'max_iter': 3000, 'solver': 'newton-cg'}
 ===========================================================================
    Metric  Baseline Logistic Regression  Tuned Logistic Regression
  Accuracy                        0.4137                     0.4112
@@ -34,7 +31,8 @@ Precision                        0.6904                     0.6762
  F1-Score                        0.4834                     0.4768
 
 ===============================================================================================
-Comparison of Baseline, Baseline + SMOTE and Tuned Gaussian Naive Bayes
+Comparison of Baseline, Baseline + SMOTE and Tuned Gaussian Naive Baye
+{'var_smoothing': np.float64(0.0004832930238571757)}
 ===============================================================================================
    Metric  Baseline Naive Bayes  Baseline + SMOTE  Tuned Naive Bayes
  Accuracy                0.2251            0.2136             0.3228
@@ -44,6 +42,8 @@ Precision                0.6284            0.6251             0.6610
 
 ==================
 Decision Tree
+BS - Tree Depth        : 28
+TUNED - {'ccp_alpha': 0.0, 'criterion': 'entropy', 'max_depth': 20, 'max_features': None, 'min_samples_leaf': 1, 'min_samples_split': 2}
 ==================
 
                     Model  Accuracy  Precision  Recall  F1-Score
@@ -52,6 +52,7 @@ Decision Tree
 
 ===================
 Random Forest
+{'n_estimators': 100, 'min_samples_split': 5, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 30, 'bootstrap': False}
 ===================
 
                     Model  Accuracy  Precision  Recall  F1-Score
@@ -60,6 +61,7 @@ Random Forest
 
 ==========
 SVM
+{'C': 100, 'degree': 2, 'gamma': 0.1, 'kernel': 'rbf'}
 ==========
 
            Baseline   Tuned
