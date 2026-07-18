@@ -16,6 +16,14 @@ KNN
 2     Recall        0.519818     0.550817
 3   F1-Score        0.514367     0.554472
 
+========== Baseline SMOTE vs Tuned SMOTE KNN ==========
+
+      Metric  Baseline SMOTE  Tuned SMOTE
+0   Accuracy        0.519818     0.550817
+1  Precision        0.543952     0.582015
+2     Recall        0.519818     0.550817
+3   F1-Score        0.514367     0.554472
+
 ===========================================================================
 Comparison of Baseline vs Tuned Logistic Regression
 ===========================================================================
